@@ -1,0 +1,88 @@
+name: studymate
+description: A mobile application designed to empower students to manage academic schedules, tasks, and learning resources efficiently.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Firebase Services
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  cloud_firestore: ^4.13.6
+  firebase_storage: ^11.5.6
+  firebase_messaging: ^14.7.10
+  
+  # Local Database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # UI Components
+  cupertino_icons: ^1.0.2
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.1
+  
+  # File Management
+  file_picker: ^6.1.1
+  path_provider: ^2.1.1
+  
+  # QR Code Generation
+  qr_flutter: ^4.1.0
+  qr_code_scanner: ^1.0.1
+  
+  # Charts and Analytics
+  fl_chart: ^0.65.0
+  
+  # Notifications
+  flutter_local_notifications: ^16.3.0
+  
+  # HTTP and API
+  http: ^1.1.0
+  dio: ^5.3.2
+  
+  # Encryption
+  encrypt: ^5.0.3
+  
+  # Image and Media
+  cached_network_image: ^3.3.0
+  
+  # Date and Time
+  table_calendar: ^3.0.9
+  
+  # Google Services
+  google_sign_in: ^6.1.6
+  
+  # Apple Sign In
+  sign_in_with_apple: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/translations/
+  
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700 
